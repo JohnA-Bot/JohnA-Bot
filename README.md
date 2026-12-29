@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm John Adalumo
 
-<!--
-**JohnA-Bot/JohnA-Bot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI Engineer & Software Developer** based in Nigeria. I build low-code automation and CRM systems that turn enquiries into booked calls.
 
-Here are some ideas to get you started:
+## What I do
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- AI automation and chatbot workflows
+- CRM automation with GoHighLevel and HubSpot
+- Low-code automation with n8n, Make and Zapier
+- API integrations and webhooks
+- Websites and landing pages with Webflow, WordPress, HTML, CSS and JavaScript
+- Meta, Google and Facebook Ads connected to landing pages and CRM follow-up
+
+## Featured work
+
+- **Visitor to Booked Job** — a CRM follow-up system for turning website visitors into booked appointments
+- **BookLocal** — booking app UI/UX concept
+- **SwiftNest** — social campaign and brand identity
+- Audited 200 business websites for conversion and follow-up leaks
+
+## Tech and tools
+
+JavaScript · HTML · CSS · n8n · Make · Zapier · GoHighLevel · HubSpot · Webflow · WordPress · Figma
+
+## Connect
+
+- Behance: https://www.behance.net/johnadalumo
+- LinkedIn: https://www.linkedin.com/in/john-adalumo-a98617282/
+- Email: johnhub480@gmail.com
+
+I am open to remote AI automation, CRM automation and software development work.
