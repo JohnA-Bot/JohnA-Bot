@@ -1,11 +1,11 @@
 # Hi, I'm John Adalumo
 
-**AI Engineer & Software Developer** based in Nigeria. I build low-code automation and CRM systems that turn enquiries into booked calls.
+**AI Engineer & Software Developer** based in Nigeria. I build marketing automation, CRM systems and websites that turn enquiries into booked calls.
 
 ## What I do
 
-- AI automation and chatbot workflows
-- CRM automation with GoHighLevel and HubSpot
+- AI engineering and AI automation workflows
+- Marketing automation and CRM automation with GoHighLevel and HubSpot
 - Low-code automation with n8n, Make and Zapier
 - API integrations and webhooks
 - Websites and landing pages with Webflow, WordPress, HTML, CSS and JavaScript
